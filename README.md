@@ -93,6 +93,20 @@ orion-link-frontend/
    ```
 3. Abra `http://localhost:5500` en su navegador. En `pages/auth.html` dispone de los **4 botones de acceso rápido por rol** (`Admin NOC`, `Soporte N1/N2`, `Técnico Campo`, `Cliente FTTH`) para comprobar cada dashboard especializado.
 
+## Documentación Técnica del Proyecto
+
+| Documento | Propósito |
+|---|---|
+| [`IA_CONTENT.md`](./IA_CONTENT.md) | Contenido integral del portal web FTTH, flujo de los 4 roles y consumo sin demos. |
+| [`ARCHITECTURE.md`](./ARCHITECTURE.md) | Arquitectura multipágina (`9` vistas HTML), jerarquía OOP `RoleWorkspaceStrategy` y árbol de archivos. |
+| [`STACK_TECH.md`](./STACK_TECH.md) | Lenguajes (HTML5, CSS3 bitema, Vanilla JS ESM OOP), SVG y despliegue en Netlify. |
+| [`SECURITY.md`](./SECURITY.md) | Guardia anti-`bfcache`, RBAC por vista HTML, anti-XSS y regla explícita sobre `.env`. |
+| [`DECISIONS.md`](./DECISIONS.md) | Registro de Decisiones de Arquitectura (`ADR-001` a `ADR-008`). |
+| [`TASK.md`](./TASK.md) | Tareas ejecutadas trazadas contra cada ADR desde `v1.0.0` hasta la fase actual. |
+| [`AGENTS.md`](./AGENTS.md) | Roles de agentes de ingeniería, reglas operativas del repo y modelos de IA empleados. |
+| [`SKILLS.md`](./SKILLS.md) | Habilidades (`skills`) aplicadas a los agentes del frontend y sus entregables. |
+| [`CHANGELOG.md`](./CHANGELOG.md) | Historial cronológico de versiones (`v1.0.0` → `v1.5.0`) bajo formato Keep a Changelog. |
+
 ## Autoría
 
 - **Autor:** Henrik Anderson Oloroso García ([Anderson-Oloroso](https://github.com/Anderson-Oloroso)).

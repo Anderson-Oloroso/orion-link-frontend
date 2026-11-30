@@ -1,0 +1,16 @@
+# DECISIONS — Registro de Decisiones de Arquitectura (`orion-link-frontend`)
+
+Decisiones técnicas que definen la estructura visual, modular y de seguridad de **`orion-link-frontend`**.
+
+---
+
+| ID | Decisión | Contexto y Justificación | Consecuencia / Implementación |
+|---|---|---|---|
+| **ADR-001** | **JavaScript Vanilla ES2022+ Modules 100% OOP (Sin Frameworks Pesados)** | Priorizar velocidad de carga, cero pasos de compilación y claridad estructural orientada a objetos directa en el navegador. | Clases modulares en `js/` (`ApiClient`, `DashboardApp`, `RoleWorkspaceStrategy`, `AuthPageController`, `LandingController`, `ThemeManager`, `UIUtils`). |
+| **ADR-002** | **Sistema Visual Bitema Oficial Orion Link (Claro / Noche NOC)** | Los operadores NOC trabajan en turnos nocturnos donde el alto contraste oscuro reduce fatiga visual manteniendo el estándar WCAG. | Tokens CSS en [`css/styles.css`](./css/styles.css) con paleta oficial (`#06142E`/`#0077E6` en claro y `#01091D`/`#19B5FE` en noche NOC) + isotipo SVG [`orion-link-mark.svg`](./assets/img/orion-link-mark.svg). |
+| **ADR-003** | **Dashboards Polimórficos por Rol (`RoleWorkspaceStrategy`)** | Inicialmente los 4 roles veían casi el mismo tablero genérico. | Patrón Strategy en [`js/role-workspaces.js`](./js/role-workspaces.js) con 4 subclases (`AdminNocWorkspace`, `SupportAgentWorkspace`, `FieldTechWorkspace`, `CustomerPortalWorkspace`). |
+| **ADR-004** | **Separación Multipágina (`pages/*.html`) en lugar de Monolito `dashboard.html`** | Concentrar los 6 dominios operativos en un único HTML crecía innecesariamente en DOM y acoplamiento. | Se dividió en 7 vistas protegidas desacopladas (`dashboard.html`, `topology.html`, `outages.html`, `contracts.html`, `tickets.html`, `dispatches.html`, `users.html`) con guardia RBAC por página y carga selectiva de datos. |
+| **ADR-005** | **Guardia Anti-`bfcache` para Botón "Atrás" Post-Logout** | Al cerrar sesión y presionar "Atrás", la memoria `bfcache` del navegador restauraba el DOM anterior y un `catch` permisivo leía `localStorage`. | Reemplazo de historial (`window.location.replace`), bandera en `sessionStorage`, `cache: 'no-store'`, metadatos `no-cache` y listeners `pageshow`/`visibilitychange` en `DashboardApp`. |
+| **ADR-006** | **Eliminación Total de Datos Demo y Conexión 100% a MySQL** | Evitar cualquier número o usuario ficticio incrustado en HTML (`value="password"`, métricas estáticas en `index.html`). | Placeholders `—` hidratados vía API y carga dinámica de roles activos desde `GET /api/v1/auth/roles-directory`. |
+| **ADR-007** | **Auto-Detección de Entorno (`localhost` vs Producción Netlify/Railway)** | Soportar tanto pruebas locales contra Docker como despliegue público sin cambiar código manualmente. | `ApiClient.DEFAULT_BASE_URL` apunta automáticamente a `https://orion-link-backend-production.up.railway.app/api/v1` en producción. |
+| **ADR-008** | **Despliegue en Netlify y Regla de No Lectura de `.env`** | Publicación atómica CDN global con cabeceras de seguridad y protección absoluta de secretos. | `netlify.toml` con cabeceras defensivas, `.gitignore` bloqueando `.env`/`.netlify/`, y regla explícita en `SECURITY.md` prohibiendo leer `.env` (solo `.env.example`). |
