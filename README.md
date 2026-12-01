@@ -79,8 +79,10 @@ orion-link-frontend/
 │   ├── dispatches.html             # Vista independiente: Despacho de Cuadrillas y Certificación Óptica en Campo
 │   └── users.html                  # Vista independiente: Directorio y Auditoría RBAC de Usuarios (Exclusivo Admin)
 ├── .gitignore
+├── planning/                       # Documentación técnica unificada (IA_CONTENT, ARCHITECTURE, STACK_TECH, SECURITY, DECISIONS, TASK, AGENTS, SKILLS)
 ├── index.html                      # Landing page y monitor público de red FTTH
 ├── netlify.toml                    # Configuración lista para despliegue en Netlify
+├── CHANGELOG.md
 └── README.md
 ```
 
@@ -93,19 +95,19 @@ orion-link-frontend/
    ```
 3. Abra `http://localhost:5500` en su navegador. En `pages/auth.html` dispone de los **4 botones de acceso rápido por rol** (`Admin NOC`, `Soporte N1/N2`, `Técnico Campo`, `Cliente FTTH`) para comprobar cada dashboard especializado.
 
-## Documentación Técnica del Proyecto
+## Documentación Técnica del Proyecto (`planning/`)
 
 | Documento | Propósito |
 |---|---|
-| [`IA_CONTENT.md`](./IA_CONTENT.md) | Contenido integral del portal web FTTH, flujo de los 4 roles y consumo sin demos. |
-| [`ARCHITECTURE.md`](./ARCHITECTURE.md) | Arquitectura multipágina (`9` vistas HTML), jerarquía OOP `RoleWorkspaceStrategy` y árbol de archivos. |
-| [`STACK_TECH.md`](./STACK_TECH.md) | Lenguajes (HTML5, CSS3 bitema, Vanilla JS ESM OOP), SVG y despliegue en Netlify. |
-| [`SECURITY.md`](./SECURITY.md) | Guardia anti-`bfcache`, RBAC por vista HTML, anti-XSS y regla explícita sobre `.env`. |
-| [`DECISIONS.md`](./DECISIONS.md) | Registro de Decisiones de Arquitectura (`ADR-001` a `ADR-008`). |
-| [`TASK.md`](./TASK.md) | Tareas ejecutadas trazadas contra cada ADR desde `v1.0.0` hasta la fase actual. |
-| [`AGENTS.md`](./AGENTS.md) | Roles de agentes de ingeniería, reglas operativas del repo y modelos de IA empleados. |
-| [`SKILLS.md`](./SKILLS.md) | Habilidades (`skills`) aplicadas a los agentes del frontend y sus entregables. |
-| [`CHANGELOG.md`](./CHANGELOG.md) | Historial cronológico de versiones (`v1.0.0` → `v1.5.0`) bajo formato Keep a Changelog. |
+| [`planning/IA_CONTENT.md`](./planning/IA_CONTENT.md) | Contenido integral del portal web FTTH, flujo de los 4 roles y consumo sin demos. |
+| [`planning/ARCHITECTURE.md`](./planning/ARCHITECTURE.md) | Arquitectura multipágina (`9` vistas HTML), jerarquía OOP `RoleWorkspaceStrategy` y árbol de archivos. |
+| [`planning/STACK_TECH.md`](./planning/STACK_TECH.md) | Lenguajes (HTML5, CSS3 bitema, Vanilla JS ESM OOP), SVG y despliegue en Netlify. |
+| [`planning/SECURITY.md`](./planning/SECURITY.md) | Guardia anti-`bfcache`, RBAC por vista HTML, anti-XSS y regla explícita sobre `.env`. |
+| [`planning/DECISIONS.md`](./planning/DECISIONS.md) | Registro de Decisiones de Arquitectura (`ADR-001` a `ADR-008`). |
+| [`planning/TASK.md`](./planning/TASK.md) | Tareas ejecutadas trazadas contra cada ADR desde `v1.0.0` hasta la fase actual. |
+| [`planning/AGENTS.md`](./planning/AGENTS.md) | Roles de agentes de ingeniería, reglas operativas del repo y modelos de IA empleados. |
+| [`planning/SKILLS.md`](./planning/SKILLS.md) | Habilidades (`skills`) aplicadas a los agentes del frontend y sus entregables. |
+| [`CHANGELOG.md`](./CHANGELOG.md) | Historial cronológico de versiones (`v1.0.0` → `v1.5.1`) bajo formato Keep a Changelog. |
 
 ## Autoría
 

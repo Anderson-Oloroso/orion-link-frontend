@@ -4,13 +4,20 @@ Todos los cambios relevantes de este repositorio se documentan siguiendo el form
 
 ---
 
+## [1.5.1] - 2026-12-01
+
+### Cambiado
+- Unificación de los 8 documentos de planificación, arquitectura y gobernanza (`IA_CONTENT.md`, `ARCHITECTURE.md`, `STACK_TECH.md`, `SECURITY.md`, `DECISIONS.md`, `TASK.md`, `AGENTS.md`, `SKILLS.md`) dentro de la carpeta dedicada [`planning/`](./planning/ARCHITECTURE.md), manteniendo `README.md` y `CHANGELOG.md` en la raíz del repositorio y actualizando todos los enlaces cruzados.
+
+---
+
 ## [1.5.0] - 2026-11-30
 
 ### Añadido
-- Suite completa de gobernanza y documentación técnica del frontend: [`IA_CONTENT.md`](./IA_CONTENT.md), [`ARCHITECTURE.md`](./ARCHITECTURE.md), [`STACK_TECH.md`](./STACK_TECH.md), [`SECURITY.md`](./SECURITY.md) (con prohibición explícita de lectura sobre `.env`), [`DECISIONS.md`](./DECISIONS.md), [`TASK.md`](./TASK.md), [`AGENTS.md`](./AGENTS.md), [`SKILLS.md`](./SKILLS.md) y este `CHANGELOG.md`.
+- Suite completa de gobernanza y documentación técnica del frontend: [`IA_CONTENT.md`](./planning/IA_CONTENT.md), [`ARCHITECTURE.md`](./planning/ARCHITECTURE.md), [`STACK_TECH.md`](./planning/STACK_TECH.md), [`SECURITY.md`](./planning/SECURITY.md) (con prohibición explícita de lectura sobre `.env`), [`DECISIONS.md`](./planning/DECISIONS.md), [`TASK.md`](./planning/TASK.md), [`AGENTS.md`](./planning/AGENTS.md), [`SKILLS.md`](./planning/SKILLS.md) y este `CHANGELOG.md`.
 
 ### Cambiado
-- Reacondicionado [`AGENTS.md`](./AGENTS.md) con roles públicos de ingeniería, reglas operativas de frontend/seguridad y modelos de IA empleados.
+- Reacondicionado [`AGENTS.md`](./planning/AGENTS.md) con roles públicos de ingeniería, reglas operativas de frontend/seguridad y modelos de IA empleados.
 - Actualizado [`README.md`](./README.md) con índice directo hacia todos los documentos técnicos.
 
 ---
