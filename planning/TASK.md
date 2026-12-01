@@ -13,7 +13,7 @@ Historial de tareas ejecutadas en **`orion-link-frontend`** trazadas contra [`DE
 ### `v1.4.0` – `v1.4.1` · Cero Datos Demo y Despliegue en Netlify conectado a Railway
 - [x] **T-012 (ADR-006):** Eliminar métricas estáticas de [`index.html`](../index.html) y botones/valores de prueba quemados de [`pages/auth.html`](../pages/auth.html).
 - [x] **T-013 (ADR-006 / ADR-007):** Actualizar [`js/auth.js`](../js/auth.js) para poblar perfiles activos en tiempo real desde MySQL (`/auth/roles-directory`) y [`js/api.js`](../js/api.js) para enlazar Netlify con Railway.
-- [x] **T-014 (ADR-008):** Crear sitio `orion-link-frontend` en Netlify, añadir `.netlify/` a `.gitignore`, desplegar a `https://orion-link-frontend.netlify.app` y documentar URLs cruzadas en `README.md`.
+- [x] **T-014 (ADR-008):** Crear sitio en Netlify (actualmente `orion-link`), añadir `.netlify/` a `.gitignore`, desplegar a `https://orion-link.netlify.app` y documentar URLs cruzadas en `README.md`.
 
 ### `v1.3.0` – `v1.3.1` · Arquitectura Multipágina HTML y Logotipo Único
 - [x] **T-010 (ADR-004):** Extraer 6 vistas HTML independientes (`topology.html`, `outages.html`, `contracts.html`, `tickets.html`, `dispatches.html`, `users.html`), reducir `dashboard.html` a centro de mando con directorio de módulos e implementar guardia RBAC + carga selectiva en `js/app.js` y `js/role-workspaces.js`.
