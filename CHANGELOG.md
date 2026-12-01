@@ -4,6 +4,13 @@ Todos los cambios relevantes de este repositorio se documentan siguiendo el form
 
 ---
 
+## [1.5.3] - 2026-12-01
+
+### Cambiado
+- Actualizada la URL oficial de producción en Netlify a [`https://orion-link.netlify.app`](https://orion-link.netlify.app) en [`README.md`](./README.md) y documentación bajo [`planning/`](./planning/IA_CONTENT.md).
+
+---
+
 ## [1.5.2] - 2026-12-01
 
 ### Añadido

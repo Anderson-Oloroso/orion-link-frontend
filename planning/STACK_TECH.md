@@ -16,6 +16,6 @@
 
 | Herramienta / Servicio | Configuración | Propósito |
 |---|---|---|
-| **Netlify** | [`netlify.toml`](../netlify.toml) (`publish = "."`, cabeceras `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`) | Despliegue estático atómico con HTTPS en [`https://orion-link-frontend.netlify.app`](https://orion-link-frontend.netlify.app). |
+| **Netlify** | [`netlify.toml`](../netlify.toml) (`publish = "."`, cabeceras `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`) | Despliegue estático atómico con HTTPS en [`https://orion-link.netlify.app`](https://orion-link.netlify.app). |
 | **Fetch API + Cookies** | `credentials: 'include'`, `cache: 'no-store'`, `Authorization: Bearer` | Comunicación segura contra [`orion-link-backend`](https://github.com/Anderson-Oloroso/orion-link-backend) alojado en Railway. |
 | **Web Storage API** | `localStorage` + `sessionStorage` + eventos `pageshow` / `visibilitychange` | Persistencia de tema, URL de API y bandera activa de sesión para bloqueo estricto post-logout ante botón "Atrás" (`bfcache`). |
