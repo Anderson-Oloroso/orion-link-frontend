@@ -104,6 +104,10 @@ export class ApiClient {
             const error = new Error(errorMessage);
             error.status = response.status;
             error.payload = payload;
+            error.retryAfter = Number(response.headers.get('Retry-After')) || null;
+            error.rateLimitRemaining = response.headers.get('RateLimit-Remaining');
+            error.rateLimitLimit = response.headers.get('RateLimit-Limit');
+            error.rateLimitReset = Number(response.headers.get('RateLimit-Reset')) || null;
             throw error;
         }
 
