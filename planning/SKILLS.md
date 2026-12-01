@@ -7,7 +7,7 @@ Catálogo de habilidades (`skills`) aplicadas por los agentes durante el diseño
 | Skill | Categoría | Roles que la Aplicaron | Resultado Concreto en `orion-link-frontend` |
 |---|---|---|---|
 | **`idea-refine`** | Concepción UX/UI | Ingeniero Web Fullstack | Definición de la experiencia para 4 roles operativos FTTH y del monitor público de Cajas NAP. |
-| **`diagram-design`** | Diagramación Visual | Arquitecto de Diseño Visual | Diagramas interactivos HTML/SVG de arquitectura desacoplada y flujo de 4 roles en [`docs/diagrams/`](./docs/diagrams/orion-link-architecture.html). |
+| **`diagram-design`** | Diagramación Visual | Arquitecto de Diseño Visual | Diagramas interactivos HTML/SVG de arquitectura desacoplada y flujo de 4 roles en [`docs/diagrams/`](../docs/diagrams/orion-link-architecture.html). |
 | **`frontend-design`** | Identidad y Diseño Bitema | Arquitecto de Diseño Visual, Ingeniero Web Fullstack | Paleta bitema oficial Orion Link (Claro y Modo Noche NOC), lockup tipográfico de topbar, isotipo SVG orbital FTTH y semáforo óptico `dBm`. |
 | **`frontend-ui-engineering`** | Ingeniería de Interfaces | Ingeniero Web Fullstack | Implementación del patrón Strategy polimórfico (`RoleWorkspaceStrategy`), separación de 7 vistas HTML protegidas, carga selectiva de API, guardia anti-`bfcache` y flujo 100% libre de datos demo. |
 | **`netlify-deploy`** | Despliegue Cloud Estático | Líder de Entrega, Ingeniero Web Fullstack | Creación del sitio `orion-link-frontend` en Netlify, configuración de `netlify.toml`, exclusión de `.netlify/` en `.gitignore` y publicación en [`https://orion-link-frontend.netlify.app`](https://orion-link-frontend.netlify.app). |

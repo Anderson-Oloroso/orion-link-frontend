@@ -12,9 +12,9 @@ Este documento define las directrices operativas para cualquier agente de IA que
    - Nunca se deben introducir secretos, contraseñas ni datos demo estáticos en HTML, CSS o módulos JS.
 2. **Arquitectura Multipágina & Estrategia Polimórfica OOP:**
    - Respetar la separación por dominio bajo `pages/` (`dashboard.html`, `topology.html`, `outages.html`, `contracts.html`, `tickets.html`, `dispatches.html`, `users.html`) y declarar `<body data-page="...">`.
-   - Toda vista o permiso por rol se gestiona desde [`js/role-workspaces.js`](./js/role-workspaces.js) (`RoleWorkspaceStrategy`).
+   - Toda vista o permiso por rol se gestiona desde [`js/role-workspaces.js`](../js/role-workspaces.js) (`RoleWorkspaceStrategy`).
 3. **Seguridad en Cliente (`bfcache` & XSS):**
-   - Mantener la guardia `pageshow`/`visibilitychange` en [`js/app.js`](./js/app.js), navegación por `window.location.replace(...)` y saneamiento obligatorio con `UIUtils.escapeHtml(...)`.
+   - Mantener la guardia `pageshow`/`visibilitychange` en [`js/app.js`](../js/app.js), navegación por `window.location.replace(...)` y saneamiento obligatorio con `UIUtils.escapeHtml(...)`.
 4. **Flujo de Versionado (Gitflow):**
    - Trabajar cambios atómicos en ramas `feature/*`, `fix/*`, `refactor/*` o `docs/*`, integrar hacia `develop` con `--no-ff` y publicar hacia `main` con etiqueta SemVer.
 
@@ -25,7 +25,7 @@ Este documento define las directrices operativas para cualquier agente de IA que
 | Rol de Ingeniería | Fase / Alcance | Responsabilidad y Entregables |
 |---|---|---|
 | **Ingeniero Web Fullstack** | Fundación, dashboards polimórficos, separación multipágina y producción (`v1.0.0`, `v1.1.0`, `v1.3.0`, `v1.4.0`) | Desarrollar los módulos Vanilla JS ES2022+ OOP (`ApiClient`, `DashboardApp`, `RoleWorkspaceStrategy`, `AuthPageController`, `LandingController`), extraer las 6 vistas HTML desde `dashboard.html`, eliminar datos demo y conectar Netlify con Railway. |
-| **Arquitecto de Diseño Visual y Diagramas** | Identidad de marca bitema y diagramas (`v1.0.0`, `v1.2.0`) | Diseñar los diagramas HTML/SVG (`docs/diagrams/`), construir el isotipo SVG [`assets/img/orion-link-mark.svg`](./assets/img/orion-link-mark.svg) e implementar la paleta bitema Claro / Modo Noche NOC en [`css/styles.css`](./css/styles.css). |
+| **Arquitecto de Diseño Visual y Diagramas** | Identidad de marca bitema y diagramas (`v1.0.0`, `v1.2.0`) | Diseñar los diagramas HTML/SVG (`docs/diagrams/`), construir el isotipo SVG [`assets/img/orion-link-mark.svg`](../assets/img/orion-link-mark.svg) e implementar la paleta bitema Claro / Modo Noche NOC en [`css/styles.css`](../css/styles.css). |
 | **Auditor de Seguridad en Cliente** | Sesión post-logout, XSS y política de secretos (`v1.1.0`, `v1.5.0`) | Implementar la protección anti-`bfcache`, el reemplazo de historial, el control RBAC por vista HTML y fijar en [`SECURITY.md`](./SECURITY.md) la regla explícita sobre `.env`. |
 | **Líder de Entrega y Gitflow** | Control de versiones y despliegue Netlify (`v1.0.0` – `v1.5.0`) | Organizar commits atómicos por archivo/módulo, fusiones `--no-ff` a `develop` y `main`, tags SemVer y publicación continua en Netlify. |
 | **Subagentes de Auditoría (Solo-Lectura)** | Inspección previa a refactorización (`v1.0.0`, `v1.3.0`) | Inventariar selectores DOM, formularios, tablas y reglas `[data-roles]` antes de dividir `dashboard.html` en 7 vistas protegidas independientes, y validar limpieza de archivos `.md`. |

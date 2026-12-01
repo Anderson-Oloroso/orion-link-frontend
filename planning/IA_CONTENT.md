@@ -12,9 +12,9 @@ Este documento resume el propósito, los flujos de usuario, las reglas de negoci
 
 ## 2. Flujo de Interfaz por Vistas y 4 Roles Operativos
 
-1. **Monitor Público ([`index.html`](./index.html)):** Muestra métricas globales, salud en vivo de Cajas NAP y planes simétricos FTTH consultados directamente desde `GET /api/v1/dashboard/summary`, `GET /api/v1/topology/naps` y `GET /api/v1/plans`.
-2. **Portal de Autenticación ([`pages/auth.html`](./pages/auth.html)):** Consulta en tiempo real `GET /api/v1/auth/roles-directory` para mostrar las cuentas activas por rol en MySQL InnoDB, además de ofrecer login dual y registro de nuevos suscriptores con DPI (13 dígitos).
-3. **Centro de Mando Polimórfico ([`pages/dashboard.html`](./pages/dashboard.html)):** Instancia la estrategia OOP correspondiente al rol autenticado (`RoleWorkspaceStrategy`) para mostrar KPIs dedicados, widget operativo exclusivo y tarjetas hacia las vistas HTML autorizadas:
+1. **Monitor Público ([`index.html`](../index.html)):** Muestra métricas globales, salud en vivo de Cajas NAP y planes simétricos FTTH consultados directamente desde `GET /api/v1/dashboard/summary`, `GET /api/v1/topology/naps` y `GET /api/v1/plans`.
+2. **Portal de Autenticación ([`pages/auth.html`](../pages/auth.html)):** Consulta en tiempo real `GET /api/v1/auth/roles-directory` para mostrar las cuentas activas por rol en MySQL InnoDB, además de ofrecer login dual y registro de nuevos suscriptores con DPI (13 dígitos).
+3. **Centro de Mando Polimórfico ([`pages/dashboard.html`](../pages/dashboard.html)):** Instancia la estrategia OOP correspondiente al rol autenticado (`RoleWorkspaceStrategy`) para mostrar KPIs dedicados, widget operativo exclusivo y tarjetas hacia las vistas HTML autorizadas:
 
 | Rol | Estrategia OOP (`js/role-workspaces.js`) | Vistas HTML Autorizadas (`allowedPages`) | Enfoque Visual y Operativo |
 |---|---|---|---|
