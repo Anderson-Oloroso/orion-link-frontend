@@ -4,6 +4,19 @@ Todos los cambios relevantes de este repositorio se documentan siguiendo el form
 
 ---
 
+## [1.5.2] - 2026-12-01
+
+### Añadido
+- Propagación de cabeceras `Retry-After`, `RateLimit-Limit`, `RateLimit-Remaining` y `RateLimit-Reset` en errores HTTP dentro de [`ApiClient.request()`](./js/api.js).
+- Cooldown regresivo en [`AuthPageController.applyRateLimitCooldown()`](./js/auth.js) con deshabilitación accesible (`disabled`, `aria-disabled="true"`) del botón submit ante respuestas `429`.
+- Estilo visual `.status-dot.warning`, `.toast.warning` y estados `:disabled` accesibles en [`css/styles.css`](./css/styles.css) para modo claro y modo noche NOC.
+
+### Corregido
+- Preservación de la sesión autenticada en [`DashboardApp.verifySessionStrict()`](./js/app.js) ante errores `429` transitorios en `/auth/me`, evitando expulsión falsa a `auth.html`.
+- Manejo diferenciado en [`UIUtils.checkHealth()`](./js/utils.js) para reportar `"API Limitada (429)"` en lugar de `"API Desconectada"`.
+
+---
+
 ## [1.5.1] - 2026-12-01
 
 ### Cambiado

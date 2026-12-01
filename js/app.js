@@ -99,7 +99,19 @@ export class DashboardApp {
                 userBadge.textContent = `${DashboardApp.currentUser.fullName} · ${UIUtils.formatRoleLabel(DashboardApp.currentUser.role)}`;
             }
             return true;
-        } catch {
+        } catch (err) {
+            if (err?.status === 429) {
+                DashboardApp.currentUser = ApiClient.getStoredUser();
+                const userBadge = document.getElementById('current-user-display');
+                if (userBadge && DashboardApp.currentUser) {
+                    userBadge.textContent = `${DashboardApp.currentUser.fullName} · ${UIUtils.formatRoleLabel(DashboardApp.currentUser.role)}`;
+                }
+                UIUtils.showToast(
+                    `Límite de peticiones alcanzado (429). Espere ${err.retryAfter || 60}s antes de reintentar.`,
+                    'warning'
+                );
+                return Boolean(DashboardApp.currentUser);
+            }
             DashboardApp.forceRedirectToLogin();
             return false;
         }

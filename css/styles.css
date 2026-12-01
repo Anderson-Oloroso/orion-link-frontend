@@ -205,6 +205,7 @@ a {
 }
 
 .status-dot.online { background: var(--optical-optimal); }
+.status-dot.warning { background: #f59e0b; }
 .status-dot.offline { background: var(--optical-critical); }
 
 /* --- BUTTONS & INPUTS --- */
@@ -225,6 +226,12 @@ a {
 
 .btn:hover { opacity: 0.92; }
 .btn:active { transform: translateY(1px); }
+.btn:disabled,
+.btn[aria-disabled="true"] {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
 
 .btn-primary {
   background-color: var(--brand-accent);
@@ -501,6 +508,7 @@ th {
 }
 
 .toast.error { border-left-color: var(--optical-critical); }
+.toast.warning { border-left-color: var(--optical-warning); }
 .toast.success { border-left-color: var(--optical-optimal); }
 
 .hidden { display: none !important; }

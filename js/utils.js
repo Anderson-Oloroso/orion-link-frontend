@@ -80,7 +80,12 @@ export class UIUtils {
             dots.forEach((d) => { d.className = 'status-dot online'; });
             texts.forEach((t) => { t.textContent = `API Conectada (v${res.version || '1.0.0'})`; });
             return true;
-        } catch {
+        } catch (err) {
+            if (err?.status === 429) {
+                dots.forEach((d) => { d.className = 'status-dot warning'; });
+                texts.forEach((t) => { t.textContent = `API Limitada (429 · ${err.retryAfter || 60}s)`; });
+                return false;
+            }
             dots.forEach((d) => { d.className = 'status-dot offline'; });
             texts.forEach((t) => { t.textContent = 'API Desconectada (Clic para URL)'; });
             return false;
