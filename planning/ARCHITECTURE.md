@@ -35,13 +35,13 @@ Navegador del Usuario
 
 | Archivo | Clase(s) | Responsabilidad Principal |
 |---|---|---|
-| [`js/api.js`](./js/api.js) | `ApiClient` | Resuelve automáticamente la URL base (`localhost` vs Railway producción), envía cookies `HttpOnly` + Bearer con cabeceras `no-store` y limpia sesión ante `401`. |
-| [`js/role-workspaces.js`](./js/role-workspaces.js) | `RoleWorkspaceStrategy` + 4 subclases | Define `allowedPages`, menú de navegación por rol, KPIs específicos, widget exclusivo y tarjetas de módulo en `dashboard.html`. |
-| [`js/app.js`](./js/app.js) | `DashboardApp` | Verifica sesión contra `/auth/me`, ejecuta guardia `pageshow`/`visibilitychange` contra `bfcache`, impone acceso por página (`isPageAllowed`) y carga únicamente los endpoints de la vista activa (`refreshPageData`). |
-| [`js/auth.js`](./js/auth.js) | `AuthPageController` | Consulta cuentas reales por rol desde `/auth/roles-directory`, procesa login/registro y reemplaza historial con `window.location.replace`. |
-| [`js/landing.js`](./js/landing.js) | `LandingController` | Hidrata métricas NOC, tabla pública de Cajas NAP y planes simétricos FTTH desde la base de datos. |
-| [`js/theme.js`](./js/theme.js) | `ThemeManager` | Conmuta y persiste el tema visual bitema (Modo Claro / Modo Noche NOC) alineado con la marca Orion Link. |
-| [`js/utils.js`](./js/utils.js) | `UIUtils` | Escape anti-XSS (`escapeHtml`), notificaciones toast, badges de potencia óptica `dBm` e indicador interactivo de conexión a la API. |
+| [`js/api.js`](../js/api.js) | `ApiClient` | Resuelve automáticamente la URL base (`localhost` vs Railway producción), envía cookies `HttpOnly` + Bearer con cabeceras `no-store` y limpia sesión ante `401`. |
+| [`js/role-workspaces.js`](../js/role-workspaces.js) | `RoleWorkspaceStrategy` + 4 subclases | Define `allowedPages`, menú de navegación por rol, KPIs específicos, widget exclusivo y tarjetas de módulo en `dashboard.html`. |
+| [`js/app.js`](../js/app.js) | `DashboardApp` | Verifica sesión contra `/auth/me`, ejecuta guardia `pageshow`/`visibilitychange` contra `bfcache`, impone acceso por página (`isPageAllowed`) y carga únicamente los endpoints de la vista activa (`refreshPageData`). |
+| [`js/auth.js`](../js/auth.js) | `AuthPageController` | Consulta cuentas reales por rol desde `/auth/roles-directory`, procesa login/registro y reemplaza historial con `window.location.replace`. |
+| [`js/landing.js`](../js/landing.js) | `LandingController` | Hidrata métricas NOC, tabla pública de Cajas NAP y planes simétricos FTTH desde la base de datos. |
+| [`js/theme.js`](../js/theme.js) | `ThemeManager` | Conmuta y persiste el tema visual bitema (Modo Claro / Modo Noche NOC) alineado con la marca Orion Link. |
+| [`js/utils.js`](../js/utils.js) | `UIUtils` | Escape anti-XSS (`escapeHtml`), notificaciones toast, badges de potencia óptica `dBm` e indicador interactivo de conexión a la API. |
 
 ---
 
@@ -76,17 +76,18 @@ orion-link-frontend/
 │   ├── tickets.html                       # Tickets de soporte y triaje N1/N2
 │   ├── topology.html                      # Topología de Planta Externa (OLTs y Cajas NAP)
 │   └── users.html                         # Directorio y Auditoría RBAC (Exclusivo Admin)
+├── planning/
+│   ├── AGENTS.md
+│   ├── ARCHITECTURE.md
+│   ├── DECISIONS.md
+│   ├── IA_CONTENT.md
+│   ├── SECURITY.md
+│   ├── SKILLS.md
+│   ├── STACK_TECH.md
+│   └── TASK.md
 ├── .gitignore                             # Excluye .env, .env.local, node_modules/ y .netlify/
-├── AGENTS.md
-├── ARCHITECTURE.md
 ├── CHANGELOG.md
-├── DECISIONS.md
-├── IA_CONTENT.md
 ├── index.html                             # Landing page y monitor público de red FTTH
 ├── netlify.toml                           # Reglas de publicación y cabeceras HTTP de seguridad en Netlify
-├── README.md
-├── SECURITY.md
-├── SKILLS.md
-├── STACK_TECH.md
-└── TASK.md
+└── README.md
 ```
