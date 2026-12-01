@@ -29,5 +29,5 @@ Este documento resume el propósito, los flujos de usuario, las reglas de negoci
 
 | Componente | Repositorio GitHub | URL en Producción |
 |---|---|---|
-| **Frontend (`orion-link-frontend`)** | [github.com/Anderson-Oloroso/orion-link-frontend](https://github.com/Anderson-Oloroso/orion-link-frontend) | [`https://orion-link-frontend.netlify.app`](https://orion-link-frontend.netlify.app) |
+| **Frontend (`orion-link-frontend`)** | [github.com/Anderson-Oloroso/orion-link-frontend](https://github.com/Anderson-Oloroso/orion-link-frontend) | [`https://orion-link.netlify.app`](https://orion-link.netlify.app) |
 | **Backend (`orion-link-backend`)** | [github.com/Anderson-Oloroso/orion-link-backend](https://github.com/Anderson-Oloroso/orion-link-backend) | [`https://orion-link-backend-production.up.railway.app/api/v1/health`](https://orion-link-backend-production.up.railway.app/api/v1/health) |
